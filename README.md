@@ -148,6 +148,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Brakeman](https://github.com/presidentbeef/brakeman) – Security scanner for Ruby on Rails.
 - [Snyk](https://snyk.io/) – Dependency and container vulnerability scanning.
 - [bcrypt](https://github.com/kelektiv/node.bcrypt.js/) – Secure password hashing for Node.js applications.
+- [RowShield](https://rowshield.dev/) - Postgres and Supabase Row-Level Security (RLS) policy linter and remediation audit.
 
 ## Learning Resources
 
