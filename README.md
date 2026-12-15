@@ -173,6 +173,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Awesome SaaS](https://github.com/brandonhimpfen/awesome-saas)
 - [Awesome Cloud](https://github.com/brandonhimpfen/awesome-cloud)
 - [Awesome API Security](https://github.com/awelist/awesome-api-security)
+- [Awesome Cybersecurity](https://github.com/awelist/awesome-cybersecurity)
 
 ## Contribute
 
