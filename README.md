@@ -1,38 +1,38 @@
-# Awesome Web Development [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Web Development
 
-[![DOI](https://zenodo.org/badge/1114190782.svg)](https://doi.org/10.5281/zenodo.19682092) <br />
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1114190782.svg)](https://doi.org/10.5281/zenodo.19682092)
+
+## Table of Contents
+
+- [Official Web Standards & Documentation](#official-web-standards-documentation)
+- [Frontend Frameworks](#frontend-frameworks)
+- [CSS Frameworks & UI Libraries](#css-frameworks-ui-libraries)
+- [JavaScript Libraries & Utilities](#javascript-libraries-utilities)
+- [Static Site Generators](#static-site-generators)
+- [Backend Frameworks](#backend-frameworks)
+- [APIs, GraphQL & Server-Side Tools](#apis-graphql-server-side-tools)
+- [Databases & ORMs](#databases-orms)
+- [Authentication & Authorization](#authentication-authorization)
+- [Tooling, Bundlers & Build Systems](#tooling-bundlers-build-systems)
+- [Hosting, Deployment & CI/CD](#hosting-deployment-cicd)
+- [Testing & QA](#testing-qa)
+- [Web Performance & Optimization](#web-performance-optimization)
+- [Security](#security)
+- [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
 > A curated list of frameworks, libraries, tools, browsers, developer platforms, documentation resources, and learning materials for modern **web development**, covering both frontend and backend technologies.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Official Web Standards & Documentation](#official-web-standards--documentation)
-- [Frontend Frameworks](#frontend-frameworks)
-- [CSS Frameworks & UI Libraries](#css-frameworks--ui-libraries)
-- [JavaScript Libraries & Utilities](#javascript-libraries--utilities)
-- [Static Site Generators](#static-site-generators)
-- [Backend Frameworks](#backend-frameworks)
-- [APIs, GraphQL & Server-Side Tools](#apis-graphql--server-side-tools)
-- [Databases & ORMs](#databases--orms)
-- [Authentication & Authorization](#authentication--authorization)
-- [Tooling, Bundlers & Build Systems](#tooling-bundlers--build-systems)
-- [Hosting, Deployment & CI/CD](#hosting-deployment--cicd)
-- [Testing & QA](#testing--qa)
-- [Web Performance & Optimization](#web-performance--optimization)
-- [Security](#security)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Official Web Standards & Documentation
 
@@ -152,17 +152,20 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Learning Resources
 
 ### Tutorials
+
 - [freeCodeCamp](https://www.freecodecamp.org/) – Comprehensive, hands-on curriculum for web development.
 - [W3Schools](https://www.w3schools.com/) – Beginner-friendly tutorials covering core web technologies.
 - [MDN Learning Area](https://developer.mozilla.org/en-US/docs/Learn) – Tutorials provided by Mozilla for modern web development.
 
 ### Guides
+
 - [Egghead.io](https://egghead.io/) – Short, focused video lessons for modern frameworks.
 - [Frontend Masters](https://frontendmasters.com/) – Advanced courses taught by industry experts.
 - [The Concise TypeScript Book](https://github.com/gibbok/typescript-book) – Free and open-source TypeScript book covering fundamentals through advanced concepts.
 - [The Odin Project](https://www.theodinproject.com/) – Open-source web development curriculum.
 
 ### Courses
+
 - *The Complete Web Developer Bootcamp* – Bestseller covering HTML, CSS, JS, Node, and databases.
 - *Modern React with Redux* – Comprehensive course for React development.
 - *Full-Stack Open* – In-depth, free course from the University of Helsinki covering JS, React, Node, GraphQL, and CI/CD.
@@ -183,4 +186,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
